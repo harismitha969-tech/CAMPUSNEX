@@ -1,0 +1,14 @@
+
+# Executable files
+*.exe
+*.o
+
+# Build files
+build/
+dist/
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
