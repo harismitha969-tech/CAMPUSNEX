@@ -9,8 +9,10 @@ CAMPUSNEX follows a modular Object-Oriented Programming architecture.
 3. **Resource** – Base class containing common campus resource properties.
 4. **Laboratory** – Derived class representing laboratory resources.
 
+
 ### Architecture Flow
 
+```text
 User
   |
   v
@@ -24,3 +26,4 @@ Resource Base Class
   |
   v
 Laboratory Derived Class
+```
